@@ -7,6 +7,8 @@
 ####<http://www.crummy.com/software/BeautifulSoup/>
 ####3.scrapy
 ####<http://doc.scrapy.org/en/1.0/>
+####4.urllib
+####<https://docs.python.org/3/library/urllib.html>
 ###二.参考教程
 ####1.博客
 ####<http://jecvay.com/archive>
