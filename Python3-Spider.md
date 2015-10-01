@@ -5,6 +5,8 @@
 #### <http://cn.python-requests.org/zh_CN/latest/>
 ####2.beautifulsoup4
 ####<http://www.crummy.com/software/BeautifulSoup/>
+####3.scrapy
+####<http://doc.scrapy.org/en/1.0/>
 ###二.参考教程
 ####1.博客
 ####<http://jecvay.com/archive>
@@ -12,3 +14,5 @@
 ####<http://blog.csdn.net/column/details/why-bug.html>
 ####3.鱼C工作室python3爬虫
 ####<http://blog.fishc.com/tag/python3%E7%88%AC%E8%99%AB>
+####4.宁哥的小站
+####<http://www.lining0806.com/category/spider/>
