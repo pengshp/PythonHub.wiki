@@ -1,0 +1,16 @@
+##Python计算机视觉学习编程
+Python与C/C++的结合:
+<http://cython.org/>
+###Python库介绍
+####1.NumPy
+####2.pandas
+####3.matplotlib
+####4.SciPy
+###安装包
+####Python(x,y)
+<http://pythonxy.googlecode.com>Windows平台上免费的Python科学计算安装包。
+###参考网站
+1.加州大学欧文分校非官方库
+<http://www.lfd.uci.edu/~gohlke/pythonlibs/>
+###参考数目
+1.Python数据分析(源码：https://github.com/pydata/pydata-book)
